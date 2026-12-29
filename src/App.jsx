@@ -10,7 +10,7 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="App">
+    <div className="App min-h-screen overflow-x-clip">
       <Header />
       <Hero />
       <About />
